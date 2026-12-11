@@ -1,2 +1,14 @@
-.venv/
+# Environment variables (keeps your API keys secret)
 .env
+
+# Virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# VS Code local settings
+.vscode/
